@@ -1,4 +1,4 @@
-Welcome to the Instagram- wiki!
+Welcome to the Instagram- Gopikishan
 [-] Wordlist: passlist.txt
 [-] Username: zx__gopikishan_pb_0022
 [-] Password: 272
